@@ -4,7 +4,7 @@ I've setup PopTray or PopTray U on a PC with Windows Seven 64 bit installed.
 
 I am able to check HotMail, GMail, Mail.com and POP3 accounts and remove spam using PopTray and PopFile. I'll give the major details of the setups below for each program.
 
-## PopTray(U) Settings
+### PopTray(U) Settings
 
 PopTray(U) Settings:
 
@@ -19,7 +19,7 @@ The port is always set at 110.
 No SSL Plugins are needed when using PopTray(U) with PopFile.
 Do NOT check the SSL box in PopTray.
 
-## PopTray Rules:
+### PopTray Rules:
 
 I created a RULE for each of my BUCKET LABELS (DELETE, SPAM, READ THIS, PERSONAL).
 
